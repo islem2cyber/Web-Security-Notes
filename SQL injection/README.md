@@ -12,37 +12,36 @@ to view, modify, or delete data they are not normally able to access.
 
 ---
 
-## Lab Progress
+## Learning progress
 
-| # | Lab Name | Difficulty | Status |
-|---|----------|------------|--------|
-| 1 | SQLi vulnerability in WHERE clause | Apprentice | ✅ Solved |
-| 2 | SQLi vulnerability allowing login bypass | Apprentice | ✅ Solved |
-| 3 | Querying database type and version on Oracle | Practitioner | ✅ Solved |
-| 4 | Querying database type and version on MySQL and Microsoft | Practitioner | ✅ Solved |
-| 5 | Listing database contents on non-Oracle databases | Practitioner | ✅ Solved |
-| 6 | Listing database contents on Oracle | Practitioner | ✅ Solved |
-| 7 | UNION attack, determining number of columns | Practitioner | ✅ Solved |
-| 8 | UNION attack, finding a column containing text | Practitioner | ✅ Solved |
-| 9 | UNION attack, retrieving data from other tables | Practitioner | ✅ Solved |
-| 10 | UNION attack, retrieving multiple values in single column | Practitioner | ✅ Solved |
-| 11 | Blind SQLi with conditional responses | Practitioner | ✅ Solved |
-| 12 | Blind SQLi with conditional errors | Practitioner | ✅ Solved |
-| 13 | Visible error-based SQLi | Practitioner | ✅ Solved |
-| 14 | Blind SQLi with time delays | Practitioner | ✅ Solved |
-| 15 | Blind SQLi with time delays and information retrieval | Practitioner | ✅ Solved |
-| 16 | Blind SQLi with out-of-band interaction | Practitioner | ⏳ Skipped (Burp Pro required) |
-| 17 | Blind SQLi with out-of-band data exfiltration | Practitioner | ⏳ Skipped (Burp Pro required) |
-| 18 | SQLi with filter bypass via XML encoding | Practitioner | ✅ Solved |
+**16 of 18 labs completed; 2 skipped (Burp Suite Professional required):**
+
+- Apprentice: 2/2 completed
+- Practitioner: 14/16 completed, 2 skipped
+- Postponed: 0
+- Implementation Pending: 0
+
+Labs 16 (**Blind SQLi with out-of-band interaction**) and 17 (**Blind SQLi with out-of-band data exfiltration**) have status `SKIPPED` because they require Burp Collaborator (Burp Suite Professional). They are not marked completed.
+
+See the authoritative [SQL Injection lab tracker](./lab-tracker.md) for the complete list of all 18 labs, difficulties, and statuses.
+
+## Progress summary
+
+| Difficulty | Completed | Postponed | Skipped | Implementation Pending | Total |
+|---|---:|---:|---:|---:|---:|
+| Apprentice | 2 | 0 | 0 | 0 | 2 |
+| Practitioner | 14 | 0 | 2 | 0 | 16 |
+| **Total** | **16** | **0** | **2** | **0** | **18** |
 
 ---
 
-## Topics Covered
+## Repository structure
 
-- [Basic SQLi](./01-basic-sqli.md)
-- [UNION Attacks](./02-union-attacks.md)
-- [Blind SQLi](./03-blind-sqli.md)
-- [Filter Bypass](./04-filter-bypass.md)
+- [Lab tracker](./lab-tracker.md)
+- [Basic SQLi](./basic-sqli.md)
+- [UNION Attacks](./union-attacks.md)
+- [Blind SQLi](./blind-sqli.md)
+- [Filter Bypass](./filter-bypass.md)
 
 ---
 

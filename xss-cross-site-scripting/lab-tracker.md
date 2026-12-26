@@ -60,6 +60,18 @@ Total postponed: 6 labs.
 
 ---
 
+## Progress summary
+
+| Status | Count | Notes |
+|---|---:|---|
+| COMPLETED | 24 | Foundational stage (difficulty breakdown not separately recorded in this tracker) |
+| POSTPONED | 6 | 5 Expert, 1 Practitioner |
+| SKIPPED | 0 | — |
+| IMPLEMENTATION PENDING | 0 | — |
+| **Total** | **30** | |
+
+---
+
 ## Notes
 
 - This tracker reflects the current learning status and deliberately avoids claiming mastery beyond the labs that are explicitly recorded as completed.

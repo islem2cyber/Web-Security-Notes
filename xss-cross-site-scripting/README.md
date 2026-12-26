@@ -131,10 +131,10 @@ This flow is not automatically exploitable, but it is the core pattern to analyz
 
 #### XSS contexts
 - Reflected XSS into attribute with angle brackets HTML-encoded.
-- Reflected XSS into a JavaScript string with angle brackets HTML encoded.
+- Reflected XSS into a JavaScript string with angle brackets HTML-encoded.
 - Reflected XSS into a JavaScript string with single quote and backslash escaped.
-- Reflected XSS into a JavaScript string with angle brackets and double quotes HTML encoded and single quotes escaped.
-- Stored XSS into onclick event with angle brackets and double quotes HTML encoded and single quotes and backslash escaped.
+- Reflected XSS into a JavaScript string with angle brackets and double quotes HTML-encoded and single quotes escaped.
+- Stored XSS into onclick event with angle brackets and double quotes HTML-encoded and single quotes and backslash escaped.
 - Reflected XSS into a template literal with angle brackets, single quotes, double quotes, backslash and backticks Unicode-escaped.
 - Reflected XSS into HTML context with most tags and attributes blocked.
 - Reflected XSS into HTML context with all tags blocked except custom ones.
@@ -166,19 +166,16 @@ These topics will be revisited after studying the necessary browser and security
 
 ## Where to Start
 
-The foundational XSS learning stage is complete: 24 PortSwigger XSS labs are completed and 6 advanced labs are intentionally postponed. SQL Injection is also complete, including all PortSwigger labs. The next recommended topic is **Authentication Vulnerabilities**; there is no need to repeat beginner XSS or SQL Injection material.
+The foundational XSS stage documented in this folder is complete: 24 PortSwigger XSS labs are `COMPLETED` and 6 advanced labs are `POSTPONED`.
 
-Focus areas:
-- Authentication mechanisms and authentication vs. authorization.
-- Password-based authentication weaknesses.
-- Brute-force protection, rate limiting, and username enumeration.
-- Password reset vulnerabilities and multi-factor authentication weaknesses.
-- Session management and related security issues.
+For current repository-wide progress across all topics—including SQL Injection (16 completed, 2 skipped because Burp Suite Professional is required), Authentication, Access Control, CSRF, Path Traversal, File Upload Vulnerabilities, and OS Command Injection—see the root [Web-Security-Notes README](../README.md). The next unstarted topic in the learning roadmap is **SSRF**.
 
-Keep this XSS documentation as a reference while moving through other OWASP Web Security vulnerabilities. Revisit the six postponed XSS labs later, after strengthening JavaScript, browser security, AngularJS, and CSP knowledge.
+Keep this XSS documentation as a reference while progressing through upcoming topics. Revisit the six postponed XSS labs later, after strengthening JavaScript, browser security, AngularJS, and CSP knowledge.
 
 ---
 
 ## Current State
 
-This repository reflects the current stage of the learning journey: 24 PortSwigger XSS labs have been completed, 6 advanced labs are intentionally postponed, and the focus is now moving toward other OWASP web-vulnerability topics while continuing to deepen JavaScript, browser security, CSP, and AngularJS knowledge.
+- Completed in this folder: **24 labs** (`COMPLETED`)
+- Postponed in this folder: **6 labs** (`POSTPONED`)
+- See [lab-tracker.md](./lab-tracker.md) for the authoritative list and the root [README.md](../README.md) for overall roadmap progress.
